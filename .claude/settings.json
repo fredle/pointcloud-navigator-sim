@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install:*)",
+      "Bash(python main.py --no-vis)",
+      "Bash(python -c \":*)",
+      "Bash(python main.py --no-vis --sensor-res 32x24 --sensor-fov 100x70 --seed 7)",
+      "Bash(python main.py --no-vis --help)"
+    ],
+    "additionalDirectories": [
+      "C:\\devel\\code\\personal\\pointcloud-navigator-sim"
+    ]
+  }
+}
